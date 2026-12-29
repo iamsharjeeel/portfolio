@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Sharjeel — Full-stack developer and growth engineer";
+export const alt = "Sharjeel Kanwal — CRM, AI & Automation Specialist";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -29,7 +29,7 @@ export default function Image() {
             fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace",
           }}
         >
-          SHARJEEL
+          SHARJEEL KANWAL
         </div>
         <div
           style={{
@@ -44,7 +44,7 @@ export default function Image() {
         >
           <div>Build.</div>
           <div>Deploy.</div>
-          <div style={{ color: "#FF4D2E" }}>Scale.</div>
+          <div style={{ color: "#FF4D2E" }}>Automate.</div>
         </div>
         <div
           style={{
@@ -53,7 +53,7 @@ export default function Image() {
             color: "#8A8A85",
           }}
         >
-          Full-stack developer and growth engineer
+          CRM, AI and Automation Specialist
         </div>
       </div>
     ),

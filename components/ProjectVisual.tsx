@@ -1,10 +1,5 @@
-export type ProjectVisualKind =
-  | "saas"
-  | "growth"
-  | "landing"
-  | "product"
-  | "tasks"
-  | "lawn";
+import type { ProjectVisualKind } from "@/lib/projects";
+export type { ProjectVisualKind } from "@/lib/projects";
 
 interface ProjectVisualProps {
   kind: ProjectVisualKind;

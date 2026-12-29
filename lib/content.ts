@@ -7,6 +7,20 @@ export interface CodeSnippet {
 
 export const snippets: CodeSnippet[] = [
   {
+    file: "lead-orchestration.ts",
+    lines: [
+      `<span class="cm">// illustrative workflow logic</span>`,
+      `<span class="kw">async function</span> <span class="fn">routeLead</span>(event) {`,
+      `  <span class="kw">const</span> lead = <span class="kw">await</span> crm.upsert(event);`,
+      `  <span class="kw">const</span> review = <span class="kw">await</span> ai.qualify(lead);`,
+      `  <span class="kw">if</span> (!review.valid) <span class="kw">return</span> hold(lead);`,
+      `  <span class="kw">await</span> workflow.route(lead, review);`,
+      `  <span class="kw">await</span> audit.log(lead.id);`,
+      `  <span class="kw">return</span> <span class="str">"processed"</span>;`,
+      `}`,
+    ],
+  },
+  {
     file: "meta-capi.js",
     lines: [
       `<span class="kw">async function</span> <span class="fn">sendLeadEvent</span>(data) {`,
@@ -60,8 +74,8 @@ export interface RotatorWord {
 }
 
 export const heroWords: RotatorWord[] = [
+  { w: "AUTOMATE.", c: "#FF4D2E" },
+  { w: "CONNECT.", c: "#4D8DFF" },
+  { w: "AI.", c: "#3ECF8E" },
   { w: "SCALE.", c: "#FF4D2E" },
-  { w: "CODE.", c: "#4D8DFF" },
-  { w: "ADS.", c: "#3ECF8E" },
-  { w: "SYSTEMS.", c: "#FF4D2E" },
 ];

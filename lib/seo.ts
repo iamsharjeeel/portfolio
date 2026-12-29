@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 
 export const SITE_URL = "https://sharjeel.cc";
-export const SITE_NAME = "Sharjeel";
+export const SITE_NAME = "Sharjeel Kanwal";
 export const SITE_TITLE =
-  "Sharjeel — Full-stack developer and growth engineer";
+  "Sharjeel Kanwal — CRM, AI & Automation Specialist";
 export const SITE_DESCRIPTION =
-  "Full-stack developer and growth engineer. I write the code and run the ads, so the product and the pipeline are never two different problems.";
+  "CRM, AI and automation specialist. GoHighLevel, n8n, Make, Zapier, API integrations, web development, technical SEO and content systems.";
 export const SITE_EMAIL = "hello@sharjeel.cc";
-export const SITE_JOB_TITLE = "Full-stack developer and growth engineer";
+export const SITE_JOB_TITLE = "CRM, AI and Automation Specialist";
 
 export const SOCIAL = {
   linkedin: "https://www.linkedin.com/in/iamsharjeeel/",
@@ -34,16 +34,26 @@ export const pages = {
     path: "/about",
     title: "About",
     description:
-      "Sharjeel builds products and runs acquisition as one system — Next.js, Meta ads, and GoHighLevel — without splitting design, development, and media into separate handoffs.",
+      "Career and technical experience of Sharjeel Kanwal in CRM, AI, automation, integrations, web development, SEO and content.",
     index: true,
   },
   work: {
     path: "/work",
     title: "Selected work",
     description:
-      "Shipped work: Cadence, a multi-tenant HR portal; NPI Youth Program's Meta-to-membership funnel; and a single-CTA landing page for NSEC baseball lessons.",
+      "Selected CRM, automation, SaaS, local AI operations, acquisition, SEO publishing and conversion projects.",
     index: true,
   },
+  s1mplecrm: {
+    path: "/work/s1mplecrm",
+    title: "S1mpleCRM",
+    description:
+      "Multi-tenant CRM SaaS source case study: Next.js 15, Supabase authentication, RLS, contacts, pipeline and operational workflows.",
+    index: true,
+  },
+  agentOps: {path: "/work/local-ai-operations", title:"Local AI Operations", description:"Local-first Ollama and n8n operations, resource-aware model lanes, separate queues, validation, and a private mobile command centre.", index:true},
+  acquisition: {path:"/work/acquisition-engine", title:"Acquisition Engine", description:"Permission-aware lead discovery, evidence-backed scoring, HighLevel review routing, Gmail draft-first handoffs and audit controls.", index:true},
+  seoDelivery: {path:"/work/guarded-seo-delivery", title:"Guarded SEO Delivery", description:"GitHub-backed technical SEO and guarded publishing, Cloudflare migration with 174 canonical routes preserved, validation and rollback.", index:true},
   cadence: {
     path: "/work/cadence",
     title: "Cadence",
@@ -69,7 +79,7 @@ export const pages = {
     path: "/services/full-stack-product",
     title: "Full-stack product engineering",
     description:
-      "Product engineering with Next.js, TypeScript, Supabase, and Vercel — the same stack behind Cadence and SimpleOps.",
+      "Product engineering with Next.js, TypeScript and Supabase, including S1mpleCRM, Cadence and SimpleOps.",
     index: true,
   },
   growth: {
@@ -81,23 +91,23 @@ export const pages = {
   },
   systems: {
     path: "/services/systems-automation",
-    title: "Systems and automation",
+    title: "CRM, AI and automation",
     description:
-      "Workflow automation and integrations — n8n, GoHighLevel, webhooks — including Simple Solutions and SimpleOps.",
+      "CRM, LLM workflows and business automation using GoHighLevel, n8n, Make, Zapier, APIs and webhooks.",
     index: true,
   },
   contact: {
     path: "/contact",
     title: "Contact",
     description:
-      "Start a project with Sharjeel. Email hello@sharjeel.cc or send a note about a build, a campaign, or both.",
+      "Contact Sharjeel Kanwal for remote roles, contracts or freelance CRM, AI, automation and web projects.",
     index: true,
   },
   book: {
     path: "/book",
     title: "Book a call",
     description:
-      "Request a time with Sharjeel to talk through a product build, a paid campaign, or both.",
+      "Request a time with Sharjeel to discuss a remote role, implementation contract or systems project.",
     index: true,
   },
 } as const satisfies Record<string, SeoPage>;

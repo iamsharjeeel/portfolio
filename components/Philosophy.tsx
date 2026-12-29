@@ -57,7 +57,7 @@ export default function Philosophy() {
           >
             <Image
               src="/sharjeel-headshot.png"
-              alt="Sharjeel, full-stack developer and growth engineer"
+              alt="Sharjeel Kanwal, CRM and AI automation specialist"
               fill
               sizes="(max-width: 768px) 90vw, 42vw"
               priority={false}
@@ -73,21 +73,20 @@ export default function Philosophy() {
           className="text-[clamp(24px,3.4vw,44px)] leading-[1.35] font-medium tracking-[-0.01em] self-center"
         >
           <span className="text-text-dim">
-            Most agencies split design, dev, and ads into three handoffs — and
+            A CRM, a workflow, an AI agent, and a website should never be four disconnected systems.
           </span>
           <span className="text-text font-bold">
             {" "}
-            the client pays for the gaps between them.
+            The handoffs are where work gets lost.
           </span>
           <span className="text-text-dim">
             {" "}
-            I close that gap. Same person writing the Next.js component, wiring
-            the GHL automation, and diagnosing why the{" "}
+            I connect the pieces: the data, the integration, the human decision and the{" "}
           </span>
-          <span className="text-text font-bold">Meta campaign</span>
-          <span className="text-text-dim"> went flat. </span>
+          <span className="text-text font-bold">business outcome.</span>
+          <span className="text-text-dim"> </span>
           <span className="text-text font-bold">
-            One brain, fewer handoffs, faster fixes.
+            One connected system, fewer handoffs, clearer ownership.
           </span>
         </div>
       </div>

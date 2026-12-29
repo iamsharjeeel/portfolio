@@ -2,7 +2,11 @@ import Link from "next/link";
 import { SITE_EMAIL } from "@/lib/seo";
 
 const workLinks = [
+  { href: "/work/s1mplecrm", label: "S1mpleCRM case study" },
   { href: "/work/cadence", label: "Cadence case study" },
+  { href:"/work/local-ai-operations",label:"Local AI Operations" },
+  { href:"/work/acquisition-engine",label:"Acquisition Engine" },
+  { href:"/work/guarded-seo-delivery",label:"Guarded SEO Delivery" },
   { href: "/work/npi-youth-program", label: "NPI Youth Program case study" },
   { href: "/work/nsec-baseball", label: "NSEC Baseball case study" },
 ];
@@ -10,7 +14,7 @@ const workLinks = [
 const serviceLinks = [
   { href: "/services/full-stack-product", label: "Full-stack product engineering" },
   { href: "/services/growth-paid-acquisition", label: "Growth and paid acquisition" },
-  { href: "/services/systems-automation", label: "Systems and automation" },
+  { href: "/services/systems-automation", label: "CRM, AI and automation" },
 ];
 
 export default function Footer() {
@@ -127,8 +131,8 @@ export default function Footer() {
         </div>
       </div>
       <div className="flex justify-between font-mono text-[11px] text-text-faint flex-wrap gap-2.5 pt-6 border-t border-line">
-        <span>© 2026 Sharjeel</span>
-        <span>Open for select projects</span>
+        <span>© 2026 Sharjeel Kanwal</span>
+        <span>Open to remote roles and contracts</span>
       </div>
     </footer>
   );

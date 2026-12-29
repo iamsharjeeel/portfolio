@@ -118,7 +118,7 @@ export default function Hero() {
         className="font-mono text-xs tracking-widest uppercase text-text-dim mb-5 flex gap-2.5 items-center opacity-0"
       >
         <span className="w-[7px] h-[7px] rounded-full bg-accent-green inline-block pulse-dot" />
-        Available for select projects
+        Open to remote roles & contracts
       </div>
 
       <h1
@@ -138,7 +138,7 @@ export default function Hero() {
         <br />
         <span className="reveal-mask">
           <span data-line className="inline-block text-accent">
-            <span ref={rotatorRef}>SCALE.</span>
+            <span ref={rotatorRef}>AUTOMATE.</span>
           </span>
         </span>
       </h1>
@@ -148,9 +148,9 @@ export default function Hero() {
         className="flex justify-between items-end mt-10 gap-10 flex-wrap opacity-0"
       >
         <p className="max-w-[420px] text-[15px] leading-relaxed text-text-dim">
-          I&apos;m Sharjeel — a full-stack developer and growth engineer. I write
-          the code and run the ads, so the product and the pipeline are never
-          two different problems.
+          I&apos;m Sharjeel Kanwal, a CRM, AI and automation specialist. I connect
+          GoHighLevel, n8n, Make, Zapier, APIs and web products into business
+          systems that work together.
         </p>
         <div className="font-mono text-[11px] tracking-widest uppercase text-text-faint flex items-center gap-2.5">
           <div className="scroll-line" />
