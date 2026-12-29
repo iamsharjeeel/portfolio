@@ -5,6 +5,7 @@ import PageHeader from "@/components/seo/PageHeader";
 import CtaBand from "@/components/seo/CtaBand";
 import RelatedLinks from "@/components/seo/RelatedLinks";
 import ProjectVisual from "@/components/ProjectVisual";
+import PremiumProjectVisual, { hasPremiumVisual } from "@/components/PremiumProjectVisual";
 import { builds } from "@/lib/builds";
 import { projects } from "@/lib/projects";
 import {
@@ -32,9 +33,9 @@ export default function WorkPage() {
       />
       <main id="main">
         <PageHeader
-          eyebrow="// Selected work — 03"
+          eyebrow={`// Selected work — ${String(projects.length).padStart(2, "0")}`}
           title="Shipped, not just shipped-looking"
-          lede="Three builds with public URLs and numbers that already live on this site. No invented case studies."
+          lede="Public CRM, SaaS and acquisition projects, with source repositories and case studies where available."
           crumbs={[
             { name: "Home", href: "/" },
             { name: "Work" },
@@ -50,15 +51,11 @@ export default function WorkPage() {
               >
                 <Link
                   href={project.caseStudyHref}
-                  className="work-visual aspect-[4/3] rounded-2xl relative overflow-hidden flex items-center justify-center border border-line bg-bg-raised"
+                  className="work-visual aspect-[4/3] rounded-sm relative overflow-hidden flex items-center justify-center border border-line bg-bg-raised"
                   aria-label={`${project.title} case study`}
                 >
                   <div className="work-visual-wash absolute inset-0 pointer-events-none" />
-                  <ProjectVisual
-                    kind={project.visual}
-                    size="lg"
-                    className="relative z-[1]"
-                  />
+                  {hasPremiumVisual(project.visual) ? <PremiumProjectVisual kind={project.visual} compact /> : <ProjectVisual kind={project.visual} size="lg" className="relative z-[1]" />}
                   <span className="font-mono text-[13px] text-text-faint absolute top-5 left-5 z-[2]">
                     {project.num}
                   </span>
@@ -92,14 +89,14 @@ export default function WorkPage() {
                     >
                       Read the {project.title} case study
                     </Link>
-                    <a
+                    {project.href && (<a
                       href={project.href}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-text-dim hover:text-text border-b border-transparent hover:border-text pb-1"
                     >
                       {project.linkLabel}
-                    </a>
+                    </a>)}
                   </div>
                 </div>
               </li>
@@ -165,7 +162,7 @@ export default function WorkPage() {
             {
               href: "/services/full-stack-product",
               label: "Full-stack product engineering",
-              hint: "Cadence and SimpleOps sit here.",
+              hint: "S1mpleCRM, Cadence and SimpleOps sit here.",
             },
             {
               href: "/services/growth-paid-acquisition",

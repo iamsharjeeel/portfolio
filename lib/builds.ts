@@ -19,6 +19,20 @@ export interface Build {
 // Descriptions sourced from each repo's README or the live site — no invented features.
 export const builds: Build[] = [
   {
+    name: "HighLevel AI Studio Exporter",
+    desc: "Chrome extension that exports your own HighLevel AI Studio projects into portable ZIP archives, including path and schema validation. Public source and release.",
+    lang: "TypeScript",
+    href: "https://github.com/iamsharjeeel/simple-exporter",
+    visual: "product",
+  },
+  {
+    name: "Automation Engine",
+    desc: "Serverless webhook runner prototype. Ordered workflow steps, templated field mappings, HighLevel contacts and Slack/Discord actions in the public source.",
+    lang: "JavaScript",
+    href: "https://github.com/iamsharjeeel/my-automation-engine",
+    visual: "tasks",
+  },
+  {
     name: "Simple Solutions",
     desc: "Own product — \"The System Artists.\" Custom automated workflows and technical integrations for scaling businesses. React 19 + Vite + Tailwind, booking flow wired to Resend and a HighLevel webhook.",
     lang: "Product",
@@ -82,16 +96,15 @@ export const builds: Build[] = [
   },
   {
     name: "ReVox",
-    desc: "Explore on GitHub.",
+    desc: "HighLevel API integration prototype with endpoints for fields and opportunities in the public source.",
     lang: "JavaScript",
     href: "https://github.com/iamsharjeeel/ReVox",
-    unverified: true,
   },
   {
-    name: "my-automation-engine",
-    desc: "Explore on GitHub.",
-    lang: "JavaScript",
-    href: "https://github.com/iamsharjeeel/my-automation-engine",
-    unverified: true,
+    name: "Build & Close",
+    desc: "My separate personal brand focused on business systems, marketing and automation.",
+    lang: "Personal brand",
+    href: "https://buildandclose.com",
+    linkLabel: "Brand website ↗",
   },
 ];

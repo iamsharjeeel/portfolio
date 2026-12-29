@@ -3,6 +3,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import Hero from "@/components/Hero";
 import Philosophy from "@/components/Philosophy";
 import Results from "@/components/Results";
+import Experience from "@/components/Experience";
 import Marquee from "@/components/Marquee";
 import Work from "@/components/Work";
 import Stack from "@/components/Stack";
@@ -20,6 +21,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Philosophy />
+        <Experience />
         <Results />
         <Marquee />
         <Work />

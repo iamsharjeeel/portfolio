@@ -30,7 +30,7 @@ export default function ContactPage() {
         <PageHeader
           eyebrow="// Contact"
           title="Let's talk"
-          lede="Got a build, a campaign, or both. Send a note — or book a time if you'd rather talk live."
+          lede="Open to remote CRM, AI, automation and web roles, freelance work and contracts. Send a note, or book a time."
           crumbs={[
             { name: "Home", href: "/" },
             { name: "Contact" },

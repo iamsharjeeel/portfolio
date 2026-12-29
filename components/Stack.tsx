@@ -8,16 +8,16 @@ const stack = [
     tools: "Supabase, Postgres, Vercel, Node.js",
   },
   {
-    label: "Growth",
-    tools: "Meta Ads, Meta CAPI, GoHighLevel, Google Ads",
+    label: "CRM & Growth",
+    tools: "GoHighLevel, ActiveCampaign, ClickFunnels, Meta Ads, SEO, content",
   },
   {
     label: "AI / Tooling",
-    tools: "Claude Code, Cursor Composer, local Ollama, ChatGPT/Claude API",
+    tools: "LLM workflows, AI agents, Claude, OpenAI, Gemini, local Ollama",
   },
   {
     label: "Automation",
-    tools: "n8n, GHL workflows, webhooks",
+    tools: "n8n, Make, Zapier, GoHighLevel workflows, REST APIs, webhooks",
   },
 ];
 
@@ -32,9 +32,9 @@ export default function Stack() {
           What&apos;s actually under the hood
         </span>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-px bg-line border border-line">
+      <div className="border-t border-line">
         {stack.map((s) => (
-          <div key={s.label} className="stack-card bg-bg p-7">
+          <div key={s.label} className="stack-card">
             <div className="font-mono text-[11px] text-text-faint uppercase tracking-wider mb-2.5">
               {s.label}
             </div>

@@ -29,7 +29,7 @@ export default function BookPage() {
         <PageHeader
           eyebrow="// Book"
           title="Book a call"
-          lede="Pick a time for a build, a campaign, or both. I'll confirm the slot and come prepared."
+          lede="Pick a time to discuss a role, contract or systems project. I'll confirm the slot and come prepared."
           crumbs={[
             { name: "Home", href: "/" },
             { name: "Book" },

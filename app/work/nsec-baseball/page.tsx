@@ -1,3 +1,4 @@
+import ProjectCaseArtwork from "@/components/ProjectCaseArtwork";
 import SiteChrome from "@/components/SiteChrome";
 import JsonLd from "@/components/seo/JsonLd";
 import PageHeader from "@/components/seo/PageHeader";
@@ -44,6 +45,7 @@ export default function NsecPage() {
             { name: "NSEC Baseball" },
           ]}
         />
+        <ProjectCaseArtwork kind="landing" />
 
         <section className="px-5 sm:px-8 lg:px-14 py-16 border-b border-line max-w-3xl">
           <h2 className="font-display font-extrabold text-[clamp(22px,3vw,32px)] tracking-[-0.02em] uppercase mb-6">

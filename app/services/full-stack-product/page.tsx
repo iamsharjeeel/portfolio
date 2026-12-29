@@ -30,7 +30,7 @@ export default function FullStackPage() {
         <PageHeader
           eyebrow="// Full-stack"
           title="Product engineering, not page assembly"
-          lede="I build the application: auth, roles, data, and the UI the operator actually uses. Cadence is the clearest public example."
+          lede="I build the application: auth, roles, data, and the UI the operator actually uses. S1mpleCRM and Cadence are public examples."
           crumbs={[
             { name: "Home", href: "/" },
             { name: "Full-stack product" },
@@ -97,6 +97,7 @@ export default function FullStackPage() {
         <RelatedLinks
           heading="See the work"
           links={[
+            { href: "/work/s1mplecrm", label: "S1mpleCRM case study", hint: "A multi-tenant CRM SaaS with public source." },
             {
               href: "/work/cadence",
               label: "Cadence case study",

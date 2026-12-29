@@ -33,7 +33,7 @@ export default function SystemsPage() {
         <PageHeader
           eyebrow="// Systems"
           title="Workflows that move data, not slides"
-          lede="n8n, GoHighLevel workflows, and webhooks. The boring connective tissue between a form, a CRM, and the next human who has to act."
+          lede="GoHighLevel, n8n, Make, Zapier, AI workflows, APIs and webhooks. The connective tissue between business data, decisions and actions."
           crumbs={[
             { name: "Home", href: "/" },
             { name: "Systems and automation" },
@@ -45,10 +45,9 @@ export default function SystemsPage() {
             What I actually wire
           </h2>
           <p className="text-[16px] leading-relaxed text-text-dim">
-            Lead events into GoHighLevel. Booking flows that notify a real
-            inbox. Webhooks instead of CSV exports. I use n8n and GHL
-            workflows when the job is orchestration, not another dashboard
-            nobody opens.
+            Lead events into GoHighLevel, booking notifications, data integrations, CRM
+            pipelines, AI workflow orchestration, and quality checks. I use n8n, Make,
+            Zapier and native CRM workflows depending on what the business needs.
           </p>
         </section>
 

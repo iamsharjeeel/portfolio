@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Experience from "@/components/Experience";
 import Link from "next/link";
 import SiteChrome from "@/components/SiteChrome";
 import JsonLd from "@/components/seo/JsonLd";
@@ -26,16 +27,16 @@ const stack = [
     tools: "Supabase, Postgres, Vercel, Node.js",
   },
   {
-    label: "Growth",
-    tools: "Meta Ads, Meta CAPI, GoHighLevel, Google Ads",
+    label: "CRM & Growth",
+    tools: "GoHighLevel, ActiveCampaign, ClickFunnels, Meta Ads, SEO, content",
   },
   {
     label: "AI / Tooling",
-    tools: "Claude Code, Cursor Composer, local Ollama, ChatGPT/Claude API",
+    tools: "LLM workflows, AI agents, Claude, OpenAI, Gemini, local Ollama",
   },
   {
     label: "Automation",
-    tools: "n8n, GHL workflows, webhooks",
+    tools: "n8n, Make, Zapier, GoHighLevel workflows, REST APIs, webhooks",
   },
 ];
 
@@ -56,8 +57,8 @@ export default function AboutPage() {
       <main id="main">
         <PageHeader
           eyebrow="// About"
-          title="One brain for the product and the pipeline"
-          lede="I'm Sharjeel — a full-stack developer and growth engineer. I write the code and run the ads, so the product and the pipeline are never two different problems."
+          title="One specialist for connected business systems"
+          lede="I'm Sharjeel Kanwal, a CRM, AI and automation specialist with hands-on product development, digital growth and technical operations experience."
           crumbs={[
             { name: "Home", href: "/" },
             { name: "About" },
@@ -69,7 +70,7 @@ export default function AboutPage() {
             <div className="relative aspect-[4/5] w-full overflow-hidden bg-bg-raised">
               <Image
                 src="/sharjeel-headshot.png"
-                alt="Sharjeel, full-stack developer and growth engineer"
+                alt="Sharjeel Kanwal, CRM and AI automation specialist"
                 fill
                 sizes="(max-width: 768px) 90vw, 38vw"
                 className="object-cover object-[center_12%] grayscale contrast-[1.06] brightness-[0.82] saturate-0"
@@ -80,17 +81,16 @@ export default function AboutPage() {
                 Operating philosophy
               </h2>
               <p className="text-[17px] leading-relaxed text-text-dim">
-                Most agencies split design, development, and ads into three
-                handoffs — and the client pays for the gaps between them. I
-                close that gap. Same person writing the Next.js component,
-                wiring the GoHighLevel automation, and diagnosing why the Meta
-                campaign went flat.
+                I connect CRM architecture, automation, AI workflows and web development
+                into working business systems. My background includes technical
+                support, implementation, CRM integrations, operational processes,
+                and growth systems across SaaS businesses.
               </p>
               <p className="mt-5 text-[17px] leading-relaxed font-semibold">
-                One brain, fewer handoffs, faster fixes.
+                One connected system, fewer handoffs, clearer ownership.
               </p>
               <p className="mt-8 font-mono text-xs uppercase tracking-wider text-text-faint">
-                Available for select projects
+                Open to remote roles and contracts
               </p>
             </div>
           </div>
@@ -154,13 +154,14 @@ export default function AboutPage() {
           </div>
         </section>
 
+        <Experience />
         <RelatedLinks
           heading="Where this shows up in the work"
           links={[
             {
               href: "/work",
               label: "Selected work",
-              hint: "Cadence, NPI Youth Program, and NSEC Baseball.",
+              hint: "S1mpleCRM, Cadence, NPI Youth Program and NSEC Baseball.",
             },
             {
               href: "/services/full-stack-product",

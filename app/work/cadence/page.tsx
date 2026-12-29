@@ -1,3 +1,4 @@
+import ProjectCaseArtwork from "@/components/ProjectCaseArtwork";
 import SiteChrome from "@/components/SiteChrome";
 import JsonLd from "@/components/seo/JsonLd";
 import PageHeader from "@/components/seo/PageHeader";
@@ -44,6 +45,7 @@ export default function CadencePage() {
             { name: "Cadence" },
           ]}
         />
+        <ProjectCaseArtwork kind="saas" />
 
         <section className="px-5 sm:px-8 lg:px-14 py-16 border-b border-line">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

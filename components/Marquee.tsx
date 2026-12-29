@@ -1,4 +1,4 @@
-const TAGS = ["NEXT.JS", "META ADS", "GOHIGHLEVEL", "SUPABASE"];
+const TAGS = ["GOHIGHLEVEL", "N8N", "MAKE", "ZAPIER", "AI", "NEXT.JS"];
 
 function Dot() {
   return (

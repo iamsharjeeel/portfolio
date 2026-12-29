@@ -4,6 +4,7 @@ import { useRef } from "react";
 import Link from "next/link";
 import { gsap } from "gsap";
 import ProjectVisual from "./ProjectVisual";
+import PremiumProjectVisual, { hasPremiumVisual } from "./PremiumProjectVisual";
 import type { Project } from "@/lib/projects";
 
 export default function ProjectCard({ project }: { project: Project }) {
@@ -38,18 +39,18 @@ export default function ProjectCard({ project }: { project: Project }) {
   }
 
   return (
-    <div className="work-card grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center w-[82vw] md:w-[min(64vw,760px)] flex-shrink-0">
+    <div className="work-card grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center w-[82vw] md:w-[min(74vw,910px)] flex-shrink-0">
       <Link
         ref={visualRef}
         href={project.caseStudyHref}
         aria-label={`${project.title} case study`}
         onMouseMove={handleMove}
         onMouseLeave={handleLeave}
-        className="work-visual aspect-[4/3] md:aspect-[4/5] rounded-2xl relative overflow-hidden flex items-center justify-center border border-line bg-bg-raised"
+        className="work-visual aspect-[4/3] md:aspect-[4/5] rounded-sm relative overflow-hidden flex items-center justify-center border border-line bg-bg-raised"
       >
         <div className="parallax-layer project-parallax work-visual-layer">
           <div className="work-visual-wash absolute inset-0 pointer-events-none" />
-          <ProjectVisual kind={project.visual} size="lg" className="relative z-[1]" />
+          {hasPremiumVisual(project.visual) ? <PremiumProjectVisual kind={project.visual} compact /> : <ProjectVisual kind={project.visual} size="lg" className="relative z-[1]" />}
         </div>
         <span className="font-mono text-[13px] text-text-faint absolute top-5 left-5 z-[2]">
           {project.num}
@@ -89,14 +90,14 @@ export default function ProjectCard({ project }: { project: Project }) {
               Read the {project.title} case study
             </span>
           </Link>
-          <a
+          {project.href && (<a
             href={project.href}
             target="_blank"
             rel="noopener noreferrer"
             className="font-mono text-xs tracking-wide uppercase inline-flex items-center gap-2 min-h-11 text-text-dim"
           >
             <span className="border-b border-text-dim pb-1">{project.linkLabel}</span>
-          </a>
+          </a>)}
         </div>
       </div>
     </div>
